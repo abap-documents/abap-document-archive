@@ -1,5 +1,7 @@
 # abap-document-archive
 
+> **Moved.** `zabapdoc_cl_adoc_archive` is part of [abap-output](https://github.com/abap-documents/abap-output) from its 0.5, with the same name and interface. New installations use that repository. This repository stays for its existing tags. If this package is installed, remove it before pulling abap-output 0.5, so that the class belongs to one package only. The Python simulation `archive.py` moved with it to `worker/`.
+
 Versioned business document archive with approvals, retention and delivery history for ABAP.
 
 Check state transitions before recording an event. An empty result rejects the action.
